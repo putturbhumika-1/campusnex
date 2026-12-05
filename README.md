@@ -1,5 +1,5 @@
 # campusnex
-CampusNex – smart Campus Management And Student Interaction platform
+CampusNex – smart Campus Management And Student Interaction Platform
 
 About the Project
 
